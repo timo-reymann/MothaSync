@@ -28,6 +28,43 @@ curations:
       curations:
         comment: "Package is licensed under BSD-3-Clause; the scanner only reports the scancode protobuf LicenseRef."
         concluded_license: "BSD-3-Clause"
+    # Avalonia 12.2 keeps CLA.md next to licence.md in the repository root. Scanning the repository
+    # provenance therefore reports the Microsoft CLA license (LicenseRef-scancode-ms-cla) next to the
+    # actual MIT license of the packages. Conclude MIT from the package metadata (nuspec license
+    # expression) instead. The ids stay version-less, so patch updates stay covered.
+    - id: "NuGet:Avalonia"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:Desktop"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:FreeDesktop"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:HarfBuzz"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:Native"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:Skia"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:Win32"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia:X11"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia.FreeDesktop:AtSpi"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia.Remote:Protocol"
+      curations:
+        concluded_license: "MIT"
+    - id: "NuGet:Avalonia.Themes:Fluent"
+      curations:
+        concluded_license: "MIT"
     # .NET 11 packages resolve their source to the dotnet/dotnet unified repository. Cloning and scanning
     # that multi-gigabyte tree exceeds the scan step budget, so conclude the licenses from the package
     # metadata on nuget.org instead. The ids stay version-less, so patch updates stay covered.
