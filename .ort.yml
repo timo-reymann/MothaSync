@@ -32,7 +32,7 @@ curations:
     # provenance therefore reports the Microsoft CLA license (LicenseRef-scancode-ms-cla) next to the
     # actual MIT license of the packages. Conclude MIT from the package metadata (nuspec license
     # expression) instead. The ids stay version-less, so patch updates stay covered.
-    - id: "NuGet:Avalonia"
+    - id: "NuGet::Avalonia"
       curations:
         concluded_license: "MIT"
     - id: "NuGet:Avalonia:Desktop"
