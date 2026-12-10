@@ -1,3 +1,11 @@
+## [1.7.2](https://github.com/timo-reymann/MothaSync/compare/v1.7.1...v1.7.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* curate Avalonia 12.2 package licenses so the ORT scan passes ([b0cb9f9](https://github.com/timo-reymann/MothaSync/commit/b0cb9f9a28691223452dd6c29d2e480be7186fbc))
+* use the correct empty-namespace curation id for the Avalonia root package ([63513f9](https://github.com/timo-reymann/MothaSync/commit/63513f96d0fcf7795f7ef4357cc7e3cc230cfeed))
+
 ## [1.7.1](https://github.com/timo-reymann/MothaSync/compare/v1.7.0...v1.7.1) (2026-11-23)
 
 
