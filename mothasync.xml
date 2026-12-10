@@ -88,6 +88,10 @@
       <manifest-digest sha256new="TS3LQF5BPBAVVU4AKJ2SC3QCJMLTIKZVXYEHZE6MAMZ47HZO52CQ"/>
       <archive extract="mothasync-1.7.1-win-x64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.1/mothasync-1.7.1-win-x64.zip" size="259031344" type="application/zip"/>
     </implementation>
+    <implementation arch="Windows-x86_64" id="sha1new=3b2c4838021e15e8c748434fdae0d826a50068da" released="2026-12-10" version="1.7.2">
+      <manifest-digest sha256new="LOEQW7EVFG6J7YF6V43QBPFOGBLS4C2VLVOUNTXVDO3YTS5L34FQ"/>
+      <archive extract="mothasync-1.7.2-win-x64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.2/mothasync-1.7.2-win-x64.zip" size="258971100" type="application/zip"/>
+    </implementation>
   </group>
   <group>
     <command name="run" path="MothaSync.Client"/>
@@ -242,6 +246,14 @@
     <implementation arch="Linux-aarch64" id="sha1new=668b2bf718d36fb3c861e63cfd84aabc7b11ae4f" released="2026-11-23" version="1.7.1">
       <manifest-digest sha256new="WQWX24MNTYTLJZBDWXZDEIMHNMV5VF7QE6EAMTEK24WKIRAMIZKA"/>
       <archive extract="mothasync-1.7.1-linux-arm64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.1/mothasync-1.7.1-linux-arm64.zip" size="223563520" type="application/zip"/>
+    </implementation>
+    <implementation arch="Linux-x86_64" id="sha1new=c5472d7b5d5f5c9e8a8af786a687ac1b0d374470" released="2026-12-10" version="1.7.2">
+      <manifest-digest sha256new="M5JFFRCSARNNVEYCGIE5ZCLKZQZXUDSZ7M6OMZUNTIJXNWXK7Z5Q"/>
+      <archive extract="mothasync-1.7.2-linux-x64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.2/mothasync-1.7.2-linux-x64.zip" size="228758107" type="application/zip"/>
+    </implementation>
+    <implementation arch="Linux-aarch64" id="sha1new=02506bc636ee8416970256b89f6bcf06bb47090a" released="2026-12-10" version="1.7.2">
+      <manifest-digest sha256new="SVZFHE5S7S54WOGNGIBXXK74UXLMMB4M5JZW5XUEDEZJMZPXW7WA"/>
+      <archive extract="mothasync-1.7.2-linux-arm64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.2/mothasync-1.7.2-linux-arm64.zip" size="223412570" type="application/zip"/>
     </implementation>
   </group>
   <group>
@@ -398,17 +410,25 @@
       <manifest-digest sha256new="G3EBHEWDDMDRGFNKZIT32MF7IFLOQ6PM2RYRHF4DRIGFLAENMREA"/>
       <archive extract="mothasync-1.7.1-osx-arm64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.1/mothasync-1.7.1-osx-arm64.zip" size="231292968" type="application/zip"/>
     </implementation>
+    <implementation arch="MacOSX-x86_64" id="sha1new=9b0a06136731a74e38a4c830a3f1f13675bb38c8" released="2026-12-10" version="1.7.2">
+      <manifest-digest sha256new="INY2DYGQHOT3TFBCM4LS6NNIWNP5547T34G7YP7H4JE3FZUBQPPA"/>
+      <archive extract="mothasync-1.7.2-osx-x64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.2/mothasync-1.7.2-osx-x64.zip" size="237025564" type="application/zip"/>
+    </implementation>
+    <implementation arch="MacOSX-aarch64" id="sha1new=e05e95c0609838bf18935993b8d787172a848557" released="2026-12-10" version="1.7.2">
+      <manifest-digest sha256new="WQPAZVFTKSRIM4PFYDWFCYTSUSUELTP2BUEQJY2ILG22ESJQJ7PQ"/>
+      <archive extract="mothasync-1.7.2-osx-arm64" href="https://github.com/timo-reymann/MothaSync/releases/download/v1.7.2/mothasync-1.7.2-osx-arm64.zip" size="231216113" type="application/zip"/>
+    </implementation>
   </group>
 </interface>
 <!-- Base64 Signature
-iQGzBAABCgAdFiEEZSeT/O5TvJQqSgp+vOBJryTDigQFAmsEYAcACgkQvOBJryTD
-igT9Zgv+PoX7q4cKv/6n2uGRG3aFni+B26wPsaljQf0iyxjdOEI03Ytjto0kwsPJ
-bEPtj4YXZ2gAFlk6KIQ9hrDGUTuL+vXhE5tYYTqTRu7rcKAzPpjrI5rpA/0jeojr
-4qjPdsNidpRy7hO3CdWAJndcjXROUOplUVRYzFaXGl6pHhsg/JEAuZYQBKe45qdj
-OevBZyrxUxALdFnZCg5HWDkjhkKTxlEWLz7swF+IU8zPCGgzuUKrCmrSdj9+Pmcb
-/Ebwe8GnzabwYHhe5AzjIq4O9/VYHqaZ/Dy7UF9hD975e7fqkd9CytnqjUbF8hHn
-/DEwY56ZXVTsMS+NTq/+YK9SCaSfIrp+8nnicVThB2L8AzAwZ7dSXGBvD0d6YMWl
-eXN2d/yK3sZgC+RtOHwQUzirAMExk9T5tMMkF6+4r1ZzZ+boKkIMZlOCMpJoA4xK
-Np6omMqkVKSr02vwEcMpZBWUvQ0n6WWWe4YHx+Ad6pj6AED+qBvIXibWVmS4vXEJ
-/1Gk6wHm
+iQGzBAABCgAdFiEEZSeT/O5TvJQqSgp+vOBJryTDigQFAmsa88MACgkQvOBJryTD
+igTvtwv/UzBTdW1lYUn6VphJA4aIoSsRwobHzGI/Rjli7z30n9x+5dO91TFoNjwO
+AoNrWWD+FRIIH4gbAP8WvwUaUL4hrkbbmJFjToP/q0aNDpEhh9UobAhgP2yk9zbC
+y4XeDEg68PSwDn4H7n+ocH/l69eRX3MNJIGBUOMjWPv99Qlp21XV6w3ziveO4I6M
+QHDm+l64F29XP8jxijtBTbWCGZlvAba6gEaidGHuzlNPT0hzsn4iQt4CfOtv+7pP
+6OCvy/sOGD+NaOSbwrXQNY+B7sOgrLG5/HqOholomsef70tID5zPWJN+J7RqBDuW
+IDjoDYMyHVoT0QRg0CUlzBvRGgS+imRnQYLULjAF57tA3v8MzH+7UtwbWjEdn45n
+IPmmteEOTlzFn+SrxiGjLhL+Wq8aTiFszApZ3jr0TUynLhtimPPuhofvoKdBFYYg
+rbdNEUa8qKgrUXBjWRof5vI/D9he+BOmdQhL6I3i2qqa0PpibyZgl+ZBtlunowEv
+40NqzV/o
 -->
