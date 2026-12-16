@@ -6109,7 +6109,7 @@ Public License instead of this License.
 
 ----
 
-Package: rclone:v1.76.0
+Package: rclone:v1.76.1
 
 The following copyrights and licenses were found in the source code of this package:
 
@@ -6119,7 +6119,9 @@ Copyright (c) 2017-2020 Chris Nelson
 Copyright (c) 2017 Nick Craig-Wood
 Copyright (c) 2012 by Nick Craig-Wood http://www.craig-wood.com/nick
 Copyright (c) 2019 by Nick Craig-Wood https://www.craig-wood.com/nick
+Copyright (C) 2019 by Nick Craig\-Wood https://www.craig\-wood.com/nick/
 (c) 2014 https://www.craig-wood.com/nick/ Nick Craig-Wood
+copyright protected files because Dropbox has its own c .UR
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
