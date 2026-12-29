@@ -11,9 +11,7 @@
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/MothaSync?label=version)](https://github.com/timo-reymann/MothaSync/releases)
 [![Renovate](https://img.shields.io/badge/renovate-enabled-green?logo=renovate)](https://renovatebot.com)
 
-<p align="center">
-  A system tray tool that syncs a folder from disk A to disk B.
-</p>
+A system tray tool that syncs a folder from disk A to disk B.
 
 ## Background
 
