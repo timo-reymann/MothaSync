@@ -1,5 +1,6 @@
 # MothaSync
 
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![License](https://img.shields.io/github/license/timo-reymann/MothaSync)](https://github.com/timo-reymann/MothaSync/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/MothaSync.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/MothaSync)
 [![Codecov](https://img.shields.io/codecov/c/github/timo-reymann/MothaSync)](https://app.codecov.io/gh/timo-reymann/MothaSync)
@@ -12,52 +13,8 @@
   A system tray tool that syncs a folder from disk A to disk B.
 </p>
 
-## Features
 
-- Sync folders through a desktop system tray application.
-- Run the same self-contained client on Windows, Linux, and macOS.
-- Use the bundled rclone binary for local sync operations.
-- Start automatically on user login and synchronize when all drives are connected.
-- Report sync runs to an optional server after device enrollment with a shared token.
-- Serve Prometheus metrics that show failed runs and syncs that never happened.
-
-## Requirements
-
-- Windows 10 or later, macOS 12 or later, or a recent 64-bit Linux distribution.
-- Two accessible local folders or drives to synchronize.
-- `terminal-notifier` on macOS is optional; without it, MothaSync uses the built-in notification fallback.
-
-## Installation
-
-- Download the archive for your platform from the [GitHub Releases](https://github.com/timo-reymann/MothaSync/releases) page, extract it, and start MothaSync.
-- On Windows, start the `MothaSync.exe` bootstrapper from the release instead. The bootstrapper installs 0install on first use and runs the current version from the 0install feed. It adds the app to the start menu.
-- Or manage updates through 0install directly:
-
-```bash
-0install add MothaSync https://mothasync.timo-reymann.de/mothasync.xml
-0install run MothaSync
-```
-
-Release archives are available for Windows x64, Linux x64, Linux arm64, macOS Apple Silicon, and macOS Intel. The 0install feed ships the same archives.
-
-The feed is signed by a release key kept next to the feed on `mothasync.timo-reymann.de`. 0install downloads the key automatically. On first run, 0install asks once to trust the key for `mothasync.timo-reymann.de`.
-
-Installs that use the old `timo-reymann.github.io` feed URL keep working. GitHub Pages redirects the old URL to the new domain. 0install asks once to trust the key for the new domain on the next update.
-
-The [homepage](https://mothasync.timo-reymann.de/) lists the downloads and the 0install command. The release pipeline publishes it next to the feed, and `make publish-homepage` publishes it for a single version.
-
-## Usage
-
-Configure Drive A and Drive B in the client, then start a sync from the tray application.
-
-For an end-to-end local test, generate fixtures and point Drive A and Drive B at the two created folders:
-
-```bash
-scripts/generate-test-data.sh
-# Configure the app with e2e-data/source and e2e-data/destination
-```
-
-## Motivation
+## Background
 
 MothaSync gives a focused desktop interface for keeping a folder mirrored between two local drives. No user must operate rclone by hand. This section explains the problem MothaSync solves and where the optional server fits in.
 
@@ -137,6 +94,51 @@ flowchart TD
     class failed failed;
     class paused paused;
 ```
+
+## Install
+
+### Requirements
+
+- Windows 10 or later, macOS 12 or later, or a recent 64-bit Linux distribution.
+- Two accessible local folders or drives to synchronize.
+- `terminal-notifier` on macOS is optional; without it, MothaSync uses the built-in notification fallback.
+
+- Download the archive for your platform from the [GitHub Releases](https://github.com/timo-reymann/MothaSync/releases) page, extract it, and start MothaSync.
+- On Windows, start the `MothaSync.exe` bootstrapper from the release instead. The bootstrapper installs 0install on first use and runs the current version from the 0install feed. It adds the app to the start menu.
+- Or manage updates through 0install directly:
+
+```bash
+0install add MothaSync https://mothasync.timo-reymann.de/mothasync.xml
+0install run MothaSync
+```
+
+Release archives are available for Windows x64, Linux x64, Linux arm64, macOS Apple Silicon, and macOS Intel. The 0install feed ships the same archives.
+
+The feed is signed by a release key kept next to the feed on `mothasync.timo-reymann.de`. 0install downloads the key automatically. On first run, 0install asks once to trust the key for `mothasync.timo-reymann.de`.
+
+Installs that use the old `timo-reymann.github.io` feed URL keep working. GitHub Pages redirects the old URL to the new domain. 0install asks once to trust the key for the new domain on the next update.
+
+The [homepage](https://mothasync.timo-reymann.de/) lists the downloads and the 0install command. The release pipeline publishes it next to the feed, and `make publish-homepage` publishes it for a single version.
+
+## Usage
+
+Configure Drive A and Drive B in the client, then start a sync from the tray application.
+
+For an end-to-end local test, generate fixtures and point Drive A and Drive B at the two created folders:
+
+```bash
+scripts/generate-test-data.sh
+# Configure the app with e2e-data/source and e2e-data/destination
+```
+
+## Features
+
+- Sync folders through a desktop system tray application.
+- Run the same self-contained client on Windows, Linux, and macOS.
+- Use the bundled rclone binary for local sync operations.
+- Start automatically on user login and synchronize when all drives are connected.
+- Report sync runs to an optional server after device enrollment with a shared token.
+- Serve Prometheus metrics that show failed runs and syncs that never happened.
 
 ## Server (optional)
 
@@ -218,12 +220,6 @@ increase(mothasync_sync_runs_total{status="failed"}[7d]) > 0
 - [Container image build](#makefile)
 - [GitHub Releases](https://github.com/timo-reymann/MothaSync/releases)
 
-## Contributing
-
-I welcome contributions, including bug reports, documentation improvements, fixes, and feature proposals.
-
-Please read the [Contribution Guidelines](CONTRIBUTING.md) before opening an issue or pull request.
-
 ## Development
 
 ### Requirements
@@ -283,6 +279,12 @@ docker buildx build -t mothasync-server:local -f docker/server.Dockerfile .
 ### Alternatives
 
 - [rclone](https://rclone.org/) can be used directly from the command line.
+
+## Contributing
+
+I welcome contributions, including bug reports, documentation improvements, fixes, and feature proposals.
+
+Please read the [Contribution Guidelines](CONTRIBUTING.md) before opening an issue or pull request.
 
 ## License
 
