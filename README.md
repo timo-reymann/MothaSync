@@ -1,5 +1,9 @@
 # MothaSync
 
+<p align="center">
+  <img width="300" src="./assets/logo.png" alt="MothaSync logo">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![License](https://img.shields.io/github/license/timo-reymann/MothaSync)](https://github.com/timo-reymann/MothaSync/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/MothaSync.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/MothaSync)
@@ -8,11 +12,8 @@
 [![Renovate](https://img.shields.io/badge/renovate-enabled-green?logo=renovate)](https://renovatebot.com)
 
 <p align="center">
-  <img width="300" src="./assets/logo.png" alt="MothaSync logo">
-  <br>
   A system tray tool that syncs a folder from disk A to disk B.
 </p>
-
 
 ## Background
 
